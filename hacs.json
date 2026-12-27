@@ -1,3 +1,4 @@
 {
-  "name": "qBittorrent Enhanced"
+  "name": "qBittorrent Enhanced",
+  "render_readme": true
 }

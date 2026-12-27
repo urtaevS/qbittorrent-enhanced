@@ -5,6 +5,7 @@
         "title": "qBittorrent",
         "description": "Connect to a qBittorrent WebUI/WebAPI endpoint.",
         "data": {
+          "name": "Connection name",
           "host": "URL",
           "auth_method": "Authentication",
           "verify_ssl": "Verify TLS certificate",
@@ -40,8 +41,9 @@
     "step": {
       "init": {
         "title": "qBittorrent settings",
-        "description": "Connection speed is optional. If set, speed entity maximums are calculated from it.",
+        "description": "Change the connection name and optional speed settings.",
         "data": {
+          "name": "Connection name",
           "connection_speed_mbps": "Connection speed (Mbps)",
           "update_interval": "Update interval (seconds)"
         }
